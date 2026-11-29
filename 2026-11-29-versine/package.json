@@ -1,0 +1,39 @@
+{
+  "name": "versine-clone",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Independent learning clone of Versine: an agent wallet with an MCP server, policy engine and approvals.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "mcp:http": "tsx src/mcp/http.ts",
+    "mcp:stdio": "tsx src/mcp/stdio.ts",
+    "test": "vitest run",
+    "smoke": "tsx scripts/smoke.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^4.0.111",
+    "@ai-sdk/react": "^4.0.189",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "ai": "^7.0.184",
+    "better-sqlite3": "^13.2.0",
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
